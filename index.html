@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía para abrir WhatsApp desde TikTok</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <div class="logo-container animar">
+        <img src="descargas/logo.png" alt="Logo" class="logo">
+    </div>
+    <div class="container">
+
+        <h1 class="title animar">Abrir WhatsApp desde Tiktok</h1>
+
+        <section class="step step-1 animar">
+            <h2>PASO 1</h2>
+            <p>Tocá el botón verde “Contactar por WhatsApp” que está al final de los pasos, como muestra la imagen.</p>
+            <img src="descargas/img_boton.png" alt="Paso 1" class="step-img">
+        </section>
+
+        <section class="step step-2 animar">
+            <h2>PASO 2</h2>
+            <p>Tocá los tres puntos de arriba a la derecha, como muestra la imagen.</p>
+            <img src="descargas/img_paso_2.png" alt="Paso 2" class="step-img">
+        </section>
+
+        <section class="step step-3 animar">
+            <h2>PASO 3</h2>
+            <p>Elegí la opción  <span class="resaltado">“Abrir en el navegador”</span> y listo: se abrirá nuestro chat de WhatsApp para que puedas
+                acceder.</p>
+            <img src="descargas/img_paso_3.png" alt="Paso 3" class="step-img">
+        </section>
+
+        <a class="cta animar"
+            href="https://wa.me/5492613471977?text=¡Hola!%20Quiero%20consultar%20por%20un%20vuelo%20en%20parapente"
+            target="_blank">CONTACTAR POR WHATSAPP</a>
+
+        <footer class="animar">
+            <p>¡Con estos mismos pasos seguinos en Instagram y enterate de todas las novedades!</p>
+
+            <a href="https://www.instagram.com/cieloextremoparapente" target="_blank" class="insta-box ">
+
+                <img class="icon-ig" src="descargas/logo_instagram.png" alt="Instagram">
+                <span>Seguinos en Instagram</span>
+            </a>
+
+
+        </footer>
+
+
+
+    </div>
+
+
+    
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script src="script.js"></script>
+
+<script>
+    // Observador
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+
+      // Animación con anime.js
+      anime({
+        targets: entry.target,
+        opacity: [0, 1],
+        translateY: [40, 0],
+        duration: 900,
+        easing: "easeOutExpo"
+      });
+
+      observer.unobserve(entry.target); // Importante: no repetir la animación
+    }
+  });
+});
+
+// Observar todos los elementos
+document.querySelectorAll(".animar").forEach(el => observer.observe(el));
+
+</script>
+
+</html>
